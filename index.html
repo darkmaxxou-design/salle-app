@@ -35,13 +35,13 @@
   body{ padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   button{ font-family:inherit; }
   .hidden{ display:none !important; }
- 
+
   /* ---------- Ecrans plein cadre (demarrage / choix du nombre) ---------- */
   .center-screen{ display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px; }
   .center-card{ max-width:420px; width:100%; text-align:center; }
   .brand-big .mark{ font-family:var(--mono); font-size:36px; color:var(--amber); font-weight:800; letter-spacing:1px; }
   .brand-big .sub{ display:block; color:var(--text-secondary); margin-top:8px; font-size:15px; }
- 
+
   .big-btn{
     width:100%; padding:18px; margin-top:26px; border-radius:12px; border:none;
     background:var(--amber); color:#20242B; font-size:17px; font-weight:700; cursor:pointer;
@@ -52,7 +52,7 @@
     display:inline-block; margin-top:18px; background:none; border:none;
     color:var(--text-secondary); font-size:14px; text-decoration:underline; cursor:pointer;
   }
- 
+
   .center-card h2{ font-size:20px; margin-bottom:20px; }
   .preset-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:22px; }
   .preset-btn{
@@ -69,7 +69,7 @@
     padding:13px 18px; border-radius:10px; border:none; background:var(--amber);
     color:#20242B; font-weight:700; cursor:pointer; white-space:nowrap;
   }
- 
+
   /* ---------- Header (app) ---------- */
   header.top{
     display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
@@ -98,7 +98,7 @@
     padding:8px 14px; border-radius:8px; font-size:13px; cursor:pointer; white-space:nowrap; font-weight:600;
   }
   .end-service-btn:active{ background:var(--red-dim); }
- 
+
   /* ---------- Grid view ---------- */
   main{ padding:20px; max-width:1100px; margin:0 auto; }
   .grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); gap:14px; }
@@ -110,20 +110,20 @@
     -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; touch-action:manipulation;
   }
   .table-card:active{ transform:scale(.97); }
- 
+
   .card-top{ display:flex; align-items:flex-start; justify-content:space-between; }
   .card-top .num{ font-family:var(--mono); font-size:22px; font-weight:700; }
   .card-top .pct{ font-family:var(--mono); font-size:13px; color:var(--text-secondary); }
- 
+
   .rail{ display:flex; gap:3px; margin:10px 0 8px; }
   .rail .seg{ flex:1; height:6px; border-radius:3px; background:var(--border); }
- 
+
   .status-line{ display:flex; align-items:center; gap:6px; font-size:13px; }
   .tone-free .status-line{ color:var(--grey-text); }
   .tone-alert .status-line{ color:var(--red); font-weight:600; }
   .tone-paid .status-line{ color:var(--green); font-weight:600; }
   .note-flag{ font-size:14px; margin-left:5px; vertical-align:middle; }
- 
+
   /* ---------- Detail / settings view ---------- */
   .detail-header{
     display:flex; align-items:center; gap:14px; padding:16px 20px;
@@ -140,21 +140,21 @@
   .detail-status.tone-free{ color:var(--grey-text); background:var(--bg-card); }
   .detail-status.tone-alert{ color:var(--red); background:var(--red-dim); }
   .detail-status.tone-paid{ color:var(--green); background:var(--green-dim); }
- 
+
   .detail-body{ max-width:640px; margin:0 auto; padding:22px 20px 100px; }
- 
+
   .tabs{ display:flex; gap:8px; margin-bottom:22px; }
   .tab-btn{
     flex:1; padding:12px; border-radius:10px; border:1px solid var(--border); background:var(--bg-card);
     color:var(--text-secondary); font-size:14px; font-weight:600; cursor:pointer;
   }
   .tab-btn.active{ background:var(--amber-dim); border-color:var(--amber); color:var(--amber); }
- 
+
   .detail-rail-wrap{ display:flex; align-items:center; gap:14px; margin-bottom:26px; }
   .detail-rail{ flex:1; display:flex; gap:4px; }
   .detail-rail .seg{ flex:1; height:9px; border-radius:4px; background:var(--border); }
   .detail-pct{ font-family:var(--mono); font-size:20px; font-weight:700; min-width:52px; text-align:right; }
- 
+
   .step-row{
     display:flex; align-items:center; gap:16px; padding:16px 14px; margin-bottom:10px;
     background:var(--bg-card); border:1px solid var(--border); border-radius:12px; cursor:pointer;
@@ -171,21 +171,21 @@
   .step-row.done .step-label{ color:var(--paper); }
   .step-index{ font-family:var(--mono); font-size:12px; color:var(--grey-text); }
   .pending-tag{ font-size:12px; color:var(--red); font-weight:600; white-space:nowrap; }
- 
+
   .alert-banner{
     display:flex; align-items:center; gap:10px; background:var(--red-dim); border:1px solid var(--red);
     color:var(--red); padding:12px 14px; border-radius:10px; font-size:14px; font-weight:600; margin-bottom:18px;
   }
- 
+
   .danger-zone{ margin-top:30px; text-align:center; }
   .new-table-btn{
     background:transparent; border:1px solid var(--border); color:var(--text-secondary);
     padding:12px 22px; border-radius:10px; font-size:14px; cursor:pointer;
   }
   .new-table-btn:active{ background:var(--bg-card); }
- 
+
   .empty-hint{ text-align:center; color:var(--grey-text); font-size:13px; margin-top:6px; }
- 
+
   .tag-row{
     display:flex; align-items:center; justify-content:space-between; padding:14px;
     background:var(--bg-card); border:1px solid var(--border); border-radius:10px; margin-bottom:8px; font-size:15px;
@@ -201,10 +201,29 @@
     color:#20242B; font-weight:700; cursor:pointer;
   }
   .settings-hint{ color:var(--text-secondary); font-size:13px; margin-bottom:18px; }
+
+  .main-tabs{ max-width:1100px; margin:18px auto 0; padding:0 20px; }
+  .resa-tag{
+    font-size:12px; color:var(--text-secondary); background:var(--bg-card-hover);
+    border:1px solid var(--border); border-radius:6px; padding:3px 8px; margin:8px 0 2px;
+    display:inline-block; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  }
+
+  .prep-card{ justify-content:center; align-items:flex-start; gap:6px; }
+  .resa-display{ margin-top:4px; }
+  .resa-name{ font-size:15px; font-weight:600; color:var(--paper); }
+  .resa-covers{ font-size:13px; color:var(--text-secondary); margin-top:2px; }
+  .resa-empty{ font-size:13px; color:var(--grey-text); }
+
+  .field-label{ display:block; font-size:13px; color:var(--text-secondary); margin:18px 0 8px; }
+  .field-input{
+    width:100%; padding:14px; border-radius:10px; border:1px solid var(--border);
+    background:var(--bg-card); color:var(--paper); font-size:16px;
+  }
 </style>
 </head>
 <body>
- 
+
 <!-- ============ Ecran de demarrage ============ -->
 <div id="startScreen" class="screen center-screen">
   <div class="center-card">
@@ -217,7 +236,7 @@
     <button class="link-btn hidden" id="btnNewFromStart">Nouveau service (choisir le nombre de tables)</button>
   </div>
 </div>
- 
+
 <!-- ============ Ecran choix du nombre de tables ============ -->
 <div id="countScreen" class="screen center-screen hidden">
   <div class="center-card">
@@ -230,7 +249,7 @@
     <button class="link-btn" id="btnBackToStart">Annuler</button>
   </div>
 </div>
- 
+
 <!-- ============ Ecran principal (grille des tables) ============ -->
 <div id="appScreen" class="screen hidden">
   <header class="top" id="gridHeader">
@@ -250,11 +269,15 @@
     </div>
   </header>
   <main>
+    <div class="tabs main-tabs">
+      <button class="tab-btn active" data-view="service">Salle</button>
+      <button class="tab-btn" data-view="prep">Préparer la salle</button>
+    </div>
     <div class="grid" id="grid"></div>
-    <p class="empty-hint">Touchez une table pour avancer son statut. Restez appuyé pour ouvrir le détail.</p>
+    <p class="empty-hint" id="emptyHint">Touchez une table pour avancer son statut. Restez appuyé pour ouvrir le détail.</p>
   </main>
 </div>
- 
+
 <!-- ============ Fiche detail d'une table ============ -->
 <section id="detail" class="screen hidden">
   <div class="detail-header">
@@ -267,7 +290,7 @@
       <button class="tab-btn active" data-tab="steps">Avancement</button>
       <button class="tab-btn" data-tab="notes">Notes</button>
     </div>
- 
+
     <div id="tabSteps">
       <div id="alertBanner"></div>
       <div class="detail-rail-wrap">
@@ -276,15 +299,33 @@
       </div>
       <div id="stepsList"></div>
     </div>
- 
+
     <div id="tabNotes" class="hidden"></div>
- 
+
     <div class="danger-zone">
       <button class="new-table-btn" id="resetTableBtn">Réinitialiser cette table (nouveau client)</button>
     </div>
   </div>
 </section>
- 
+
+<!-- ============ Fiche reservation (preparation du matin) ============ -->
+<section id="resaScreen" class="screen hidden">
+  <div class="detail-header">
+    <button class="back-btn" id="resaBackBtn" aria-label="Retour">←</button>
+    <div class="detail-title" id="resaTitle">Table 1</div>
+  </div>
+  <div class="detail-body">
+    <label class="field-label" for="resaNameInput">Nom</label>
+    <input type="text" id="resaNameInput" class="field-input" placeholder="Nom du client" maxlength="40">
+    <label class="field-label" for="resaCoversInput">Nombre de personnes</label>
+    <input type="number" id="resaCoversInput" class="field-input" min="1" max="30" placeholder="Ex : 4">
+    <button class="big-btn" id="resaSaveBtn">Enregistrer</button>
+    <div class="danger-zone">
+      <button class="new-table-btn" id="resaClearBtn">Effacer la réservation</button>
+    </div>
+  </div>
+</section>
+
 <!-- ============ Parametres (etiquettes de notes) ============ -->
 <section id="settingsScreen" class="screen hidden">
   <div class="detail-header">
@@ -301,13 +342,13 @@
     </div>
   </div>
 </section>
- 
+
 <script>
 const STORAGE_KEY = "salle_service_v2";
 const CONFIG_KEY = "salle_config_v1";
 const SETTINGS_KEY = "salle_settings_v1";
 const PRESET_COUNTS = [10, 15, 20, 25, 30];
- 
+
 const STEPS = [
   { key: "installe",           label: "Client installé",     icon: "👥" },
   { key: "aperitif",           label: "Apéritif",             icon: "🥂" },
@@ -317,7 +358,7 @@ const STEPS = [
   { key: "dessertsServis",     label: "Desserts servis",      icon: "🍰" },
   { key: "paye",               label: "Table payée",          icon: "💳" },
 ];
- 
+
 const COLOR_BLUE   = "#4C8FD8";
 const COLOR_VIOLET = "#9B72CF";
 const COLOR_YELLOW = "#D8C24C";
@@ -326,7 +367,7 @@ const COLOR_RED    = "#C4453A";
 const COLOR_GREEN  = "#4C8C6B";
 const COLOR_GREY   = "#3A4049";
 const COLOR_AMBER  = "#D8A34C";
- 
+
 // Couleur fixe par etape. "platsCommandes" et "dessertsCommandes" sont geres
 // a part : rouge tant que le plat/dessert correspondant n'est pas servi.
 const STEP_COLOR = {
@@ -336,30 +377,30 @@ const STEP_COLOR = {
   dessertsServis: COLOR_PINK,
   paye: COLOR_GREEN,
 };
- 
+
 function escapeHtml(s){
   return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 }
- 
+
 function hexToRgba(hex, alpha){
   const h = hex.replace("#","");
   const r = parseInt(h.substring(0,2),16), g = parseInt(h.substring(2,4),16), b = parseInt(h.substring(4,6),16);
   return `rgba(${r},${g},${b},${alpha})`;
 }
- 
+
 function colorForStep(t, key){
   if(!t.steps[key]) return null;
   if(key === "platsCommandes") return t.steps.platsServis ? STEP_COLOR.platsServis : COLOR_RED;
   if(key === "dessertsCommandes") return t.steps.dessertsServis ? STEP_COLOR.dessertsServis : COLOR_RED;
   return STEP_COLOR[key] || COLOR_AMBER;
 }
- 
+
 function colorForCard(t, tone){
   if(tone === "free") return COLOR_GREY;
   const done = countDone(t);
   return colorForStep(t, STEPS[done-1].key) || COLOR_AMBER;
 }
- 
+
 /* ---------------- Config (nombre de tables) ---------------- */
 function loadConfig(){
   try{
@@ -370,7 +411,7 @@ function loadConfig(){
 }
 function saveConfig(){ localStorage.setItem(CONFIG_KEY, JSON.stringify(config)); }
 let config = loadConfig();
- 
+
 /* ---------------- Parametres (etiquettes de notes) ---------------- */
 function loadSettings(){
   try{
@@ -387,7 +428,7 @@ function loadSettings(){
 }
 function saveSettings(){ localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); }
 let settings = loadSettings();
- 
+
 function addTag(label){
   const id = "tag_" + Date.now();
   settings.tags.push({ id, label });
@@ -399,21 +440,21 @@ function removeTag(id){
   Object.values(state).forEach(t => { if(t.notes) delete t.notes[id]; });
   saveState();
 }
- 
+
 /* ---------------- Etat des tables ---------------- */
 function emptySteps(){
   const o = {};
   STEPS.forEach(s => o[s.key] = false);
   return o;
 }
-function emptyTable(){ return { steps: emptySteps(), notes: {} }; }
- 
+function emptyTable(){ return { steps: emptySteps(), notes: {}, reservation: { name: "", covers: "" } }; }
+
 function freshState(count){
   const s = {};
   for(let i=1;i<=count;i++) s[i] = emptyTable();
   return s;
 }
- 
+
 function loadState(count){
   try{
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -423,24 +464,25 @@ function loadState(count){
       for(let i=1;i<=count;i++){
         result[i] = (parsed[i] && parsed[i].steps) ? parsed[i] : emptyTable();
         if(!result[i].notes) result[i].notes = {};
+        if(!result[i].reservation) result[i].reservation = { name: "", covers: "" };
       }
       return result;
     }
   }catch(e){}
   return freshState(count);
 }
- 
+
 function saveState(){ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
- 
+
 let TABLE_COUNT = config.tableCount || 0;
 let state = TABLE_COUNT ? loadState(TABLE_COUNT) : {};
 let currentTable = null;
 let detailTab = "steps";
- 
+
 function countDone(t){
   return STEPS.reduce((n,s)=> n + (t.steps[s.key]?1:0), 0);
 }
- 
+
 function getTone(t){
   if(t.steps.paye) return "paid";
   const waitingPlats = t.steps.platsCommandes && !t.steps.platsServis;
@@ -449,7 +491,7 @@ function getTone(t){
   if(countDone(t) === 0) return "free";
   return "active";
 }
- 
+
 function getStatusLabel(t, tone){
   if(tone === "paid") return "✓ Payée";
   if(tone === "alert"){
@@ -462,7 +504,7 @@ function getStatusLabel(t, tone){
   if(tone === "free") return "Libre";
   return "En service";
 }
- 
+
 function statusDisplay(t, tone){
   if(tone === "active"){
     const done = countDone(t);
@@ -470,11 +512,24 @@ function statusDisplay(t, tone){
   }
   return getStatusLabel(t, tone);
 }
- 
+
 function activeNoteLabels(t){
   return settings.tags.filter(tag => t.notes[tag.id]).map(tag => tag.label);
 }
- 
+
+function reservationLabel(t){
+  const r = t.reservation;
+  if(!r) return "";
+  const name = (r.name || "").trim();
+  const covers = (r.covers || "").toString().trim();
+  if(!name && !covers) return "";
+  if(name && covers) return `${name} · ${covers} pers.`;
+  if(name) return name;
+  return `${covers} pers.`;
+}
+
+let mainView = "service";
+
 function railSegmentsHtml(t){
   const done = countDone(t);
   return STEPS.map((s, idx) => {
@@ -483,15 +538,15 @@ function railSegmentsHtml(t){
     return `<span class="seg" style="${color ? `background:${color}` : ""}"></span>`;
   }).join("");
 }
- 
+
 /* ---------------- Navigation entre ecrans ---------------- */
-const SCREENS = ["startScreen","countScreen","appScreen","detail","settingsScreen"];
+const SCREENS = ["startScreen","countScreen","appScreen","detail","settingsScreen","resaScreen"];
 function showScreen(id){
   SCREENS.forEach(s => {
     document.getElementById(s).classList.toggle("hidden", s !== id);
   });
 }
- 
+
 /* ---------------- Ecran de demarrage ---------------- */
 function renderStartScreen(){
   const hasService = !!config.tableCount;
@@ -503,13 +558,19 @@ function renderStartScreen(){
   }
   showScreen("startScreen");
 }
- 
+
 document.getElementById("btnStart").addEventListener("click", () => {
   showScreen("countScreen");
 });
+function resetMainTabToService(){
+  mainView = "service";
+  document.querySelectorAll(".main-tabs .tab-btn").forEach(b => b.classList.toggle("active", b.dataset.view === "service"));
+}
+
 document.getElementById("btnResume").addEventListener("click", () => {
   TABLE_COUNT = config.tableCount;
   state = loadState(TABLE_COUNT);
+  resetMainTabToService();
   renderGrid();
   showScreen("appScreen");
 });
@@ -519,7 +580,7 @@ document.getElementById("btnNewFromStart").addEventListener("click", () => {
 document.getElementById("btnBackToStart").addEventListener("click", () => {
   renderStartScreen();
 });
- 
+
 /* ---------------- Ecran choix du nombre de tables ---------------- */
 function renderPresetGrid(){
   const grid = document.getElementById("presetGrid");
@@ -529,7 +590,7 @@ function renderPresetGrid(){
   });
 }
 renderPresetGrid();
- 
+
 function chooseCount(n){
   n = Math.max(1, Math.min(99, Math.round(n)));
   config.tableCount = n;
@@ -537,10 +598,11 @@ function chooseCount(n){
   TABLE_COUNT = n;
   state = freshState(n);
   saveState();
+  resetMainTabToService();
   renderGrid();
   showScreen("appScreen");
 }
- 
+
 document.getElementById("btnCustomValidate").addEventListener("click", () => {
   const input = document.getElementById("customCount");
   const val = parseInt(input.value, 10);
@@ -551,13 +613,23 @@ document.getElementById("btnCustomValidate").addEventListener("click", () => {
   input.value = "";
   chooseCount(val);
 });
- 
+
 /* ---------------- Grille principale ---------------- */
 function renderGrid(){
+  if(mainView === "prep"){
+    renderPrepGrid();
+  } else {
+    renderServiceGrid();
+  }
+}
+
+function renderServiceGrid(){
+  document.getElementById("emptyHint").textContent =
+    "Touchez une table pour avancer son statut. Restez appuyé pour ouvrir le détail.";
   const grid = document.getElementById("grid");
   grid.innerHTML = "";
   let occupied = 0, alerts = 0;
- 
+
   for(let i=1;i<=TABLE_COUNT;i++){
     const t = state[i];
     const tone = getTone(t);
@@ -565,7 +637,7 @@ function renderGrid(){
     const pct = Math.round((done/STEPS.length)*100);
     if(tone !== "free") occupied++;
     if(tone === "alert") alerts++;
- 
+
     const accentColor = colorForCard(t, tone);
     const statusText = statusDisplay(t, tone);
     const statusColorStyle = tone === "active" ? `style="color:${accentColor}"` : "";
@@ -573,7 +645,8 @@ function renderGrid(){
     const flagHtml = notes.length
       ? `<span class="note-flag" title="${escapeHtml(notes.join(", "))}">🚩</span>`
       : "";
- 
+    const resaText = reservationLabel(t);
+
     const card = document.createElement("button");
     card.className = `table-card tone-${tone}`;
     card.style.borderLeftColor = accentColor;
@@ -585,18 +658,60 @@ function renderGrid(){
         <span class="num">T${i}${flagHtml}</span>
         <span class="pct">${pct}%</span>
       </div>
+      ${resaText ? `<div class="resa-tag">${escapeHtml(resaText)}</div>` : ""}
       <div class="rail">${railSegmentsHtml(t)}</div>
       <div class="status-line" ${statusColorStyle}>${statusText}</div>
     `;
     attachCardGestures(card, i);
     grid.appendChild(card);
   }
- 
+
   document.getElementById("sumOccupied").textContent = occupied;
   document.getElementById("sumTotal").textContent = TABLE_COUNT;
   document.getElementById("sumAlert").textContent = alerts;
 }
- 
+
+function renderPrepGrid(){
+  document.getElementById("emptyHint").textContent =
+    "Touchez une table pour indiquer le nom du client et le nombre de personnes.";
+  const grid = document.getElementById("grid");
+  grid.innerHTML = "";
+  let occupied = 0, alerts = 0;
+
+  for(let i=1;i<=TABLE_COUNT;i++){
+    const t = state[i];
+    if(getTone(t) === "alert") alerts++;
+    if(getTone(t) !== "free") occupied++;
+    const resaText = reservationLabel(t);
+
+    const card = document.createElement("button");
+    card.className = "table-card prep-card";
+    card.innerHTML = `
+      <div class="card-top"><span class="num">T${i}</span></div>
+      <div class="resa-display">
+        ${resaText
+          ? `<div class="resa-name">${escapeHtml((t.reservation.name || "").trim() || "—")}</div>
+             ${t.reservation.covers ? `<div class="resa-covers">${escapeHtml(t.reservation.covers.toString())} pers.</div>` : ""}`
+          : `<div class="resa-empty">Ajouter réservation</div>`}
+      </div>
+    `;
+    card.addEventListener("click", () => openResaEdit(i));
+    grid.appendChild(card);
+  }
+
+  document.getElementById("sumOccupied").textContent = occupied;
+  document.getElementById("sumTotal").textContent = TABLE_COUNT;
+  document.getElementById("sumAlert").textContent = alerts;
+}
+
+document.querySelectorAll(".main-tabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    mainView = btn.dataset.view;
+    document.querySelectorAll(".main-tabs .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+    renderGrid();
+  });
+});
+
 // Fait avancer la table a l'etape suivante (tap rapide sur la grille)
 function advanceTable(i){
   const t = state[i];
@@ -608,7 +723,7 @@ function advanceTable(i){
   saveState();
   renderGrid();
 }
- 
+
 // Tap court = avance le statut. Appui long (~500ms) = ouvre la fiche detail
 // (pour corriger une erreur, ex: double tap accidentel).
 function attachCardGestures(card, i){
@@ -617,11 +732,11 @@ function attachCardGestures(card, i){
   let pressTimer = null;
   let longPressTriggered = false;
   let startX = 0, startY = 0;
- 
+
   function clearTimer(){
     if(pressTimer){ clearTimeout(pressTimer); pressTimer = null; }
   }
- 
+
   card.addEventListener("pointerdown", (e) => {
     longPressTriggered = false;
     startX = e.clientX;
@@ -633,25 +748,25 @@ function attachCardGestures(card, i){
       openDetail(i);
     }, LONG_PRESS_MS);
   });
- 
+
   card.addEventListener("pointermove", (e) => {
     if(!pressTimer) return;
     if(Math.abs(e.clientX - startX) > MOVE_THRESHOLD || Math.abs(e.clientY - startY) > MOVE_THRESHOLD){
       clearTimer();
     }
   });
- 
+
   card.addEventListener("pointerup", () => {
     const wasLongPress = longPressTriggered;
     clearTimer();
     if(!wasLongPress) advanceTable(i);
   });
- 
+
   card.addEventListener("pointerleave", clearTimer);
   card.addEventListener("pointercancel", clearTimer);
   card.addEventListener("contextmenu", (e) => e.preventDefault());
 }
- 
+
 /* ---------------- Fiche detail d'une table ---------------- */
 function openDetail(i){
   currentTable = i;
@@ -664,21 +779,21 @@ function closeDetail(){
   showScreen("appScreen");
   renderGrid();
 }
- 
+
 document.querySelectorAll(".tab-btn").forEach(btn => {
   btn.addEventListener("click", () => {
     detailTab = btn.dataset.tab;
     renderDetail();
   });
 });
- 
+
 function renderDetail(){
   const t = state[currentTable];
   const tone = getTone(t);
   const done = countDone(t);
   const pct = Math.round((done/STEPS.length)*100);
   const accentColor = colorForCard(t, tone);
- 
+
   document.getElementById("detailTitle").textContent = `Table ${currentTable}`;
   const statusEl = document.getElementById("detailStatus");
   statusEl.className = `detail-status tone-${tone}`;
@@ -690,20 +805,20 @@ function renderDetail(){
     statusEl.style.color = "";
     statusEl.style.background = "";
   }
- 
+
   document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === detailTab));
   document.getElementById("tabSteps").classList.toggle("hidden", detailTab !== "steps");
   document.getElementById("tabNotes").classList.toggle("hidden", detailTab !== "notes");
- 
+
   if(detailTab === "steps"){
     document.getElementById("detailPct").textContent = `${pct}%`;
     document.getElementById("detailRail").innerHTML = railSegmentsHtml(t);
- 
+
     const banner = document.getElementById("alertBanner");
     banner.innerHTML = tone === "alert"
       ? `<div class="alert-banner">⏳ ${getStatusLabel(t,tone).replace("⏳ ","")} — la cuisine attend d'envoyer</div>`
       : "";
- 
+
     const list = document.getElementById("stepsList");
     list.innerHTML = STEPS.map((s, idx) => {
       const isDone = t.steps[s.key];
@@ -722,7 +837,7 @@ function renderDetail(){
         </div>
       `;
     }).join("");
- 
+
     list.querySelectorAll(".step-row").forEach(row => {
       row.addEventListener("click", () => {
         const key = row.dataset.key;
@@ -740,7 +855,7 @@ function renderDetail(){
     renderNotesTab(t);
   }
 }
- 
+
 function renderNotesTab(t){
   const panel = document.getElementById("tabNotes");
   if(settings.tags.length === 0){
@@ -768,9 +883,9 @@ function renderNotesTab(t){
     });
   });
 }
- 
+
 document.getElementById("backBtn").addEventListener("click", closeDetail);
- 
+
 document.getElementById("resetTableBtn").addEventListener("click", () => {
   if(confirm(`Réinitialiser la table ${currentTable} pour un nouveau client ?`)){
     state[currentTable] = emptyTable();
@@ -778,7 +893,7 @@ document.getElementById("resetTableBtn").addEventListener("click", () => {
     renderDetail();
   }
 });
- 
+
 document.getElementById("resetDayBtn").addEventListener("click", () => {
   if(confirm("Réinitialiser toutes les tables (le nombre de tables reste le même) ?")){
     for(let i=1;i<=TABLE_COUNT;i++) state[i] = emptyTable();
@@ -786,7 +901,7 @@ document.getElementById("resetDayBtn").addEventListener("click", () => {
     renderGrid();
   }
 });
- 
+
 document.getElementById("addTableBtn").addEventListener("click", () => {
   TABLE_COUNT += 1;
   state[TABLE_COUNT] = emptyTable();
@@ -795,13 +910,49 @@ document.getElementById("addTableBtn").addEventListener("click", () => {
   saveState();
   renderGrid();
 });
- 
+
 document.getElementById("endServiceBtn").addEventListener("click", () => {
   if(confirm("Terminer le service ? Vous reviendrez à l'écran de choix du nombre de tables.")){
     showScreen("countScreen");
   }
 });
- 
+
+/* ---------------- Reservation (preparation du matin) ---------------- */
+let currentResaTable = null;
+
+function openResaEdit(i){
+  currentResaTable = i;
+  const t = state[i];
+  document.getElementById("resaTitle").textContent = `Table ${i}`;
+  document.getElementById("resaNameInput").value = t.reservation.name || "";
+  document.getElementById("resaCoversInput").value = t.reservation.covers || "";
+  showScreen("resaScreen");
+}
+
+function closeResaEdit(){
+  currentResaTable = null;
+  showScreen("appScreen");
+  renderGrid();
+}
+
+document.getElementById("resaBackBtn").addEventListener("click", closeResaEdit);
+
+document.getElementById("resaSaveBtn").addEventListener("click", () => {
+  const t = state[currentResaTable];
+  t.reservation.name = document.getElementById("resaNameInput").value.trim();
+  t.reservation.covers = document.getElementById("resaCoversInput").value.trim();
+  saveState();
+  closeResaEdit();
+});
+
+document.getElementById("resaClearBtn").addEventListener("click", () => {
+  if(confirm("Effacer la réservation de cette table ?")){
+    state[currentResaTable].reservation = { name: "", covers: "" };
+    saveState();
+    closeResaEdit();
+  }
+});
+
 /* ---------------- Parametres ---------------- */
 document.getElementById("settingsBtn").addEventListener("click", () => {
   showScreen("settingsScreen");
@@ -811,7 +962,7 @@ document.getElementById("settingsBackBtn").addEventListener("click", () => {
   showScreen("appScreen");
   renderGrid();
 });
- 
+
 function renderSettings(){
   const list = document.getElementById("tagsList");
   if(settings.tags.length === 0){
@@ -833,7 +984,7 @@ function renderSettings(){
     });
   }
 }
- 
+
 document.getElementById("addTagBtn").addEventListener("click", () => {
   const input = document.getElementById("newTagInput");
   const label = input.value.trim();
@@ -842,10 +993,10 @@ document.getElementById("addTagBtn").addEventListener("click", () => {
   input.value = "";
   renderSettings();
 });
- 
+
 /* ---------------- Demarrage ---------------- */
 renderStartScreen();
- 
+
 if("serviceWorker" in navigator){
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("sw.js").catch(()=>{});
